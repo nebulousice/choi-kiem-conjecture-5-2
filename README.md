@@ -1,9 +1,11 @@
 # The Betti numbers of $`\overline{M}_{0,n}/S_n`$, $`\overline{M}_{0,n+1}/S_n`$ and $`\mathbb{P}^1[n]/S_n`$ are asymptotically normal: a proof of Choi–Kiem Conjecture 5.2
 
-> **In one line:** Choi and Kiem conjectured that the Betti numbers of three moduli spaces, divided by the symmetric group, follow a normal law, with variances that grow linearly at one common rate. This repository proves it. The proof rests on cited results from the literature (generating-function identities of Choi, Kiem and Lee, a preprint; identity (5.10) of Choi and Kiem; and Hwang's quasi-powers theorem) and on one computer-certified inequality, $`\sigma^2>0`$. It passed four rounds of AI review. **Expert verification required.**
+> **In one line:** Choi and Kiem conjectured that the Betti numbers of three moduli spaces, divided by the symmetric group, follow a normal law, with variances that grow linearly at one common rate. This repository proves it. The proof rests on cited results from the literature (generating-function identities of Choi, Kiem and Lee, a preprint; identity (5.10) of Choi and Kiem; and Hwang's quasi-powers theorem) and on one computer-certified inequality, $`\sigma^2>0`$. The identities of Choi, Kiem and Lee come from a preprint with no journal reference as of 2026-11-27; they are used as stated, without an independent audit of their proofs. It passed four rounds of AI review. **Expert verification required.**
+
+Disclosure: Human researcher assisted by AI systems during search, proof drafting, and verification. Internally audited and computationally verified, externally unrefereed.
 
 
-> **Paper (Zenodo):** [doi:10.5281/zenodo.24600317](https://doi.org/10.5281/zenodo.24600317), author Sukhraj Sachdeva. The PDF is also in this repository ([`paper.pdf`](paper.pdf)).
+> **Paper (Zenodo):** [doi:10.5281/zenodo.24600317](https://doi.org/10.5281/zenodo.24600317), author Sukhraj Sachdeva. The PDF in this repository ([`paper.pdf`](paper.pdf)) is that paper with wording revisions of 2026-11-29 (no change to the mathematics).
 ## Summary
 
 **Theorem** (proved, conditional on the cited inputs above). Let $`X_n`$ be one of the three families $`\overline{M}_{0,n}/S_n`$, $`\overline{M}_{0,n+1}/S_n`$, $`\mathbb{P}^1[n]/S_n`$. Let $`\xi_n`$ be the random variable that takes the value $k$ with probability proportional to the $2k$-th Betti number of $`X_n`$. Then:
@@ -18,7 +20,7 @@ This is Conjecture 5.2 of J. Choi and Y.-H. Kiem, *Asymptotic distribution of th
 \sigma^2\in[0.1509759127590951970019541828119798,\ 0.1509759127590951970019541828120123].
 ```
 
-**Priority.** No novelty or priority is claimed. The credit lines are those of the final gate of 2026-11-27.
+**Credit.**
 
 - **Conjecture, conventions and data.** J. Choi and Y.-H. Kiem, *Asymptotic distribution of the Betti numbers of M̄_{0,n}*, [arXiv:2601.08369](https://arxiv.org/abs/2601.08369) (v1 2026-01-13, v2 2026-05-02), Conjecture 5.2; Proc. Natl. Acad. Sci. USA 123 (18) (2026) e2601111123, [doi:10.1073/pnas.2601111123](https://doi.org/10.1073/pnas.2601111123).
   - The same paper proves the non-quotient case (M̄_{0,n} and ℙ¹[n]).
@@ -33,11 +35,11 @@ This is Conjecture 5.2 of J. Choi and Y.-H. Kiem, *Asymptotic distribution of th
   - M. Drmota and B. Gittenberger, J. Graph Theory 31 (1999) 227–253, [doi:10.1002/(SICI)1097-0118(199907)31:3<227::AID-JGT6>3.0.CO;2-6](https://doi.org/10.1002/(SICI)1097-0118(199907)31:3%3C227::AID-JGT6%3E3.0.CO;2-6) (reference confirmed against Crossref on 2026-11-27).
 - **Related, not used in the proof.** G. Bérczi and Y.-H. Kiem, [arXiv:2605.29151](https://arxiv.org/abs/2605.29151): the Poincaré polynomial of M̄_{0,n}/S_n is not real-rooted, which rules out Harper's route.
 - **This work.**
-  - On 2026-11-27 an automated AI research pipeline (Claude models), run privately by the repository owner, applied these methods to the CKL recursion. It produced the proof, the two-implementation interval certificate for σ² > 0, and the write-up.
+  - The proof in this repository is by the author, with AI assistance as disclosed above. On 2026-11-27, AI systems (Claude models) directed by the author applied these methods to the CKL recursion and drafted the proof, the two-implementation interval certificate for σ² > 0, and the write-up.
   - AI review rounds R1–R4 (commits `01b15d5`, `a01e04d`, `cd1c38a`, `fa1b088`) used Claude Opus, Fable and Sonnet.
   - **Expert verification required.** Verified so far with: four rounds of AI review (Claude Opus checker, Claude Fable adversary, Claude Sonnet arbiter; round 4 at fa1b088: two accepts with zero issues, no major issue); a two-implementation interval-arithmetic certificate for σ² > 0 (python-flint/Arb and an independent rational-interval implementation), rerun from a clean clone; no Lean formalization (infeasible, reason given).
   - A write-up calling the proof "proposed" has been public at https://github.com/nebulousice/choi-kiem-conjecture-5-2 since 2026-11-27T15:38:56Z (commit `5e8d9c3400`).
-- **Priority line.** "A literature and catalog search on 2026-11-27 (rerun 17:17–17:28 UTC) found no published proof, disproof or claim of Conjecture 5.2. This records what was searched; it is not a priority or novelty claim."
+- **Literature search.** A literature and catalog search on 2026-11-27 (rerun 17:17–17:28 UTC) found no published proof, disproof or claim of Conjecture 5.2.
 
 (CKL abbreviates Choi–Kiem–Lee. R1–R4 are review rounds 1–4, described in [`REVIEWS.md`](REVIEWS.md). The reason Lean is infeasible is in [`LEAN.md`](LEAN.md).)
 
@@ -61,12 +63,12 @@ This is Conjecture 5.2 of J. Choi and Y.-H. Kiem, *Asymptotic distribution of th
 
 - **Hand proof:** complete in [`PROOF.md`](PROOF.md) and [`paper.tex`](paper.tex) ([`paper.pdf`](paper.pdf)), with the same numbering. Status: proved, conditional on the cited inputs.
 - **Cited:** the generating-function identities (Choi–Kiem–Lee, a preprint; identity (5.10) of Choi–Kiem) and Hwang's quasi-powers theorem.
-- **Certificate:** $`\sigma^2>0`$ is certified. Two independent interval-arithmetic programs agree: Arb ball arithmetic at 320 bits, and pure-Python rational intervals with a different route to $`\sigma^2`$. The run of record was made from a fresh clone on 2026-11-27 at 16:21 UTC, and the final gate repeated it from another fresh clone at 17:15 UTC with identical enclosures ([`cert/sigma2/`](cert/sigma2/)). It was repeated once more from a fresh copy of this repository's files ([`reproduce-check/`](reproduce-check/)).
-- **Lean:** nothing is formalized. A formalization is infeasible within this pipeline's budget ([`LEAN.md`](LEAN.md)).
+- **Certificate:** $`\sigma^2>0`$ is certified. Two independent interval-arithmetic programs agree: Arb ball arithmetic at 320 bits, and pure-Python rational intervals with a different route to $`\sigma^2`$. The run of record was made from a fresh clone on 2026-11-27 at 16:21 UTC, and it was repeated from another fresh clone at 17:15 UTC with identical enclosures ([`cert/sigma2/`](cert/sigma2/)). It was repeated once more from a fresh copy of this repository's files ([`reproduce-check/`](reproduce-check/)).
+- **Lean:** nothing is formalized. A formalization is infeasible within this project's budget ([`LEAN.md`](LEAN.md)).
 - **Reviews:** four rounds of AI review on three Claude models. Round 4, at commit `fa1b088`, passed under the two-of-three rule: two referees accepted with zero issues, the third reported one minor documentation issue, and no referee reported a major issue ([`REVIEWS.md`](REVIEWS.md)).
 - **Expert verification required.** Verified so far with: four rounds of AI review (Claude Opus checker, Claude Fable adversary, Claude Sonnet arbiter; round 4 at fa1b088: two accepts with zero issues, no major issue); a two-implementation interval-arithmetic certificate for σ² > 0 (python-flint/Arb and an independent rational-interval implementation), rerun from a clean clone; no Lean formalization (infeasible, reason given).
 
-**How it was made.** An automated AI research pipeline (Claude models), run privately by the repository owner, did the work on 2026-11-27. Separate AI agents did the priority check, the methods review, the exploration, the proof, the certificate, the reviews, the final gate and this write-up. The steps are logged below.
+**How it was made.** AI systems (Claude models), directed by the author, did the work on 2026-11-27. Separate AI model runs did the priority check, the methods review, the exploration, the proof, the certificate, the reviews, the final checks and this write-up. The steps are logged below.
 
 ## Where to start
 
@@ -119,12 +121,12 @@ B(u)=\frac{\rho(1)}{\rho(u)},\qquad \sigma^2=B''(1)+B'(1)-B'(1)^2 .
 
 ### Results along the way
 
-Status words are those of the result's claims ledger. "Proved" means a complete hand argument that passed the review rule; "certified" means a rigorous computation reproduced by an independent second implementation, with archived output; "numerical" means finite or floating-point evidence.
+Status words: "proved" means a complete hand argument that passed the review rule; "certified" means a rigorous computation reproduced by an independent second implementation, with archived output; "numerical" means finite or floating-point evidence.
 
 | # | Statement | Status | Evidence |
 | --- | --- | --- | --- |
 | 1 | Conventions match the source: Choi–Kiem Table 1 reproduced to all printed digits; the three families from the Choi–Kiem–Lee recursion agree with Getzler's formula as exact polynomials for $`n\le72`$, and with enumeration for $`n\le11`$ | numerical (exact, finite) | [`scripts/rows.py`](scripts/rows.py), [`scripts/logs/rows_N72.log`](scripts/logs/rows_N72.log); rerun in [`reproduce-check/rows_N72.out`](reproduce-check/rows_N72.out) |
-| 2 | For the Choi–Kiem–Lee tree system of $`\overline{M}_{0,n}/S_n`$: dominant singularity $`\rho`$ = 0.37707300566812184001…, $`\tau`$ = 0.76754759322466067913…, $`\mu=1/2`$, $`\sigma^2`$ = 0.15097591275909519700… > 0 (same for $`\overline{M}_{0,n+1}/S_n`$ and $`\mathbb{P}^1[n]/S_n`$) | **certified** (two independent interval implementations agree; run of record from a fresh clone, rerun at the final gate) | [`cert/sigma2/out/run6_clean_11937cb/`](cert/sigma2/out/run6_clean_11937cb/) (`CK-1.out`, `CK-1_x.out`, `compare.out`); [`cert/sigma2/out/rerun_e0f9ec4/`](cert/sigma2/out/rerun_e0f9ec4/) |
+| 2 | For the Choi–Kiem–Lee tree system of $`\overline{M}_{0,n}/S_n`$: dominant singularity $`\rho`$ = 0.37707300566812184001…, $`\tau`$ = 0.76754759322466067913…, $`\mu=1/2`$, $`\sigma^2`$ = 0.15097591275909519700… > 0 (same for $`\overline{M}_{0,n+1}/S_n`$ and $`\mathbb{P}^1[n]/S_n`$) | **certified** (two independent interval implementations agree; run of record from a fresh clone, rerun before release) | [`cert/sigma2/out/run6_clean_11937cb/`](cert/sigma2/out/run6_clean_11937cb/) (`CK-1.out`, `CK-1_x.out`, `compare.out`); [`cert/sigma2/out/rerun_e0f9ec4/`](cert/sigma2/out/rerun_e0f9ec4/) |
 | 3 | Identities $`\rho+g_2=\frac43\rho F_x>0`$ and $`g_1^2=2\rho(2+\rho)F_x`$, from the implicit equation $`Q(2+R-R_2-\log Q)=2+x`$ (here $`g_1=-q_1(1)`$ and $`g_2=q_2(1)`$ in the notation of the proof) | proved (hand proof, Lemma 7.5, part of the package that passed review round 4; the enclosure check in the primary certificate run is corroboration only, single implementation) | [`PROOF.md`](PROOF.md) Lemma 7.5; [`cert/sigma2/out/run6_clean_11937cb/CK-1.out`](cert/sigma2/out/run6_clean_11937cb/CK-1.out) (last block) |
 | 4 | **The theorem** (Conjecture 5.2, with rate $`\sigma^2`$), for all three families. Its steps include the variant of Drmota's Theorem 2.21 without $`F(0,y,u)\equiv0`$ ([`PROOF.md`](PROOF.md) Theorem 6.1), the characteristic point at $u=1$ (Proposition 4.2, Lemma 4.3) and the uniform transfer (Proposition 8.3) | **proved** (passed review round 4 at `fa1b088`: two accepts with zero issues, one minor documentation issue, no major issue); conditional on the Choi–Kiem–Lee identities (arXiv:2408.10728, a preprint), identity (5.10) of the source, and the quasi-powers theorem | [`PROOF.md`](PROOF.md), [`paper.pdf`](paper.pdf), [`REVIEWS.md`](REVIEWS.md) |
 | 5 | Consistency with exact data to $n=300$: amplitudes extrapolated from the exact totals agree with the predicted amplitudes to relative error at most $`1.63\cdot10^{-13}`$; variance slopes near $n=300$ match $`\sigma^2`$ | numerical (not used in the proof) | [`scripts/early-enclosures/logs/p1_numerics_N300.log`](scripts/early-enclosures/logs/p1_numerics_N300.log) |
@@ -137,8 +139,8 @@ Status words are those of the result's claims ledger. "Proved" means a complete 
 
 ### Timeline (all on 2026-11-27, UTC)
 
-1. Intake and priority check: the conjecture is open and unclaimed.
-2. Brief: conventions checked (Table 1 reproduced), methods reviewed, attack plans written.
+1. Priority check: the conjecture is open and unclaimed.
+2. Conventions checked (Table 1 reproduced), methods reviewed, plans of attack written.
 3. Exploration: a first pair of interval computations encloses $`\sigma^2`$; the closed form for the next coefficient of $`\overline{M}_{0,n}/S_n`$ is found.
 4. Proof written. Priority check repeated at 13:50: still open and unclaimed.
 5. Certificate: first two-implementation run, 14:46–14:49; all checks pass.
@@ -148,7 +150,7 @@ Status words are those of the result's claims ledger. "Proved" means a complete 
 9. Clean-clone certificate run of record at `11937cb`, 16:21:21–16:21:34.
 10. Review round 3 at `cd1c38a` (all three minor, documentation only); all issues fixed.
 11. Review round 4 at `fa1b088`: **pass** (arbiter accept, 0 issues; adversary accept, 0 issues; checker minor, 1 documentation issue).
-12. Final gate, 17:15–17:30: priority check rerun (17:17–17:28), certificate rerun from a fresh clone at `e0f9ec4` (17:15:26–17:15:34, identical enclosures), Table 1 check rerun; verdict PASS as a release candidate.
+12. Final checks, 17:15–17:30: priority check rerun (17:17–17:28), certificate rerun from a fresh clone at `e0f9ec4` (17:15:26–17:15:34, identical enclosures), Table 1 check rerun; all passed.
 13. This refreshed write-up; certificate rerun from a fresh copy of this repository's files, 17:36.
 
 ## Files
@@ -157,7 +159,7 @@ Status words are those of the result's claims ledger. "Proved" means a complete 
 | --- | --- |
 | [`paper.pdf`](paper.pdf), [`paper.tex`](paper.tex) | The proof as an amsart paper (21 pages) |
 | [`PROOF.md`](PROOF.md) | The complete proof in GitHub form, every step with its status word |
-| [`cert/sigma2/`](cert/sigma2/) | The certificate for $`\sigma^2>0`$: primary (Arb) and cross-check (pure Python) programs, comparison script, runner, the run of record and the final-gate rerun |
+| [`cert/sigma2/`](cert/sigma2/) | The certificate for $`\sigma^2>0`$: primary (Arb) and cross-check (pure Python) programs, comparison script, runner, the run of record and the final rerun |
 | [`reproduce-check/`](reproduce-check/) | A rerun of the certificate and the exact checks from a fresh copy of this repository's files, 2026-11-27 |
 | [`scripts/rows.py`](scripts/rows.py) | Exact Betti polynomials by three methods; Table 1 check |
 | [`scripts/checks/exact/`](scripts/checks/exact/) | Exact checks of the identities of §3 and of the two rational inequalities of Lemma 4.1 |

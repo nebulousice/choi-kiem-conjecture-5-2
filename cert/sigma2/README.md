@@ -2,7 +2,7 @@
 
 This folder holds the only computation that the proof needs: the inequality $\sigma^2>0$, equation (9.3) of [`PROOF.md`](../../PROOF.md) and of [`paper.tex`](../../paper.tex). Here $\sigma^2=B''(1)+B'(1)-B'(1)^2$ and $B(u)=\rho(1)/\rho(u)$, where $\rho(u)$ is the dominant singularity of the tree series (Corollary 6.3).
 
-The four scripts are byte-for-byte copies (LF line endings) of the committed scripts of the private pipeline repository that produced the result. Their file names carry that pipeline's internal label `CK-1`; the first comment line of `run.sh` names the script's path in that repository. Neither affects the computation, and the scripts read no other file.
+The four scripts are byte-for-byte copies (LF line endings) of the committed scripts of the private research repository that produced the result. Their file names carry that repository's internal label `CK-1`; the first comment line of `run.sh` names the script's path in that repository. Neither affects the computation, and the scripts read no other file.
 
 | Script | LF sha256 | git blob |
 | --- | --- | --- |
@@ -89,11 +89,11 @@ All three runs used Python 3.12.10 and python-flint 0.7.1 (primary only) on Wind
 
 | Folder | Run | Runtimes (primary / cross-check / wall time of `run.sh`) |
 | --- | --- | --- |
-| [`out/run6_clean_11937cb/`](out/run6_clean_11937cb/) | **Run of record.** Fresh clone of the private pipeline repository with `core.autocrlf=false`, checked out at commit `11937cbfe10d6d518cf8e06699b8c9082f1ce69b`, no file edited; 2026-11-27, 16:21:21–16:21:34 UTC. Exit codes 0, 0, 0; both logs read `(certificate scripts clean)`. | 1.2 s / 4.9 s / 10 s |
-| [`out/rerun_e0f9ec4/`](out/rerun_e0f9ec4/) | Final-gate rerun. Fresh clone with `core.autocrlf=false` at commit `e0f9ec4c833f9b65eb205121b1d37a9568766605`; 2026-11-27, 17:15:26–17:15:34 UTC. Exit codes 0, 0, 0. All four script hashes equal those of the run of record. `diff_vs_run6.log` is the diff against the run of record (the clone location is written there as `<local repo>`). | 1.0 s / 4.4 s / 5 s |
+| [`out/run6_clean_11937cb/`](out/run6_clean_11937cb/) | **Run of record.** Fresh clone of the private research repository with `core.autocrlf=false`, checked out at commit `11937cbfe10d6d518cf8e06699b8c9082f1ce69b`, no file edited; 2026-11-27, 16:21:21–16:21:34 UTC. Exit codes 0, 0, 0; both logs read `(certificate scripts clean)`. | 1.2 s / 4.9 s / 10 s |
+| [`out/rerun_e0f9ec4/`](out/rerun_e0f9ec4/) | Final rerun. Fresh clone with `core.autocrlf=false` at commit `e0f9ec4c833f9b65eb205121b1d37a9568766605`; 2026-11-27, 17:15:26–17:15:34 UTC. Exit codes 0, 0, 0. All four script hashes equal those of the run of record. `diff_vs_run6.log` is the diff against the run of record (the clone location is written there as `<local repo>`). | 1.0 s / 4.4 s / 5 s |
 | [`../../reproduce-check/cert-out/`](../../reproduce-check/cert-out/) | Rerun from a fresh copy of this repository's `cert/` folder, outside any git checkout; 2026-11-27, 17:36:29–17:36:38 UTC. Exit codes 0, 0, 0. | 1.1 s / 4.8 s / 7 s |
 
-Earlier runs, kept in the private pipeline repository, gave the same enclosures. The scripts changed between them only in lines that report provenance and file hashes, with one exception. In the very first run, `compare.py` failed one of its own checks: it required the truncated decimal 0.15097591275909519700 to lie inside the $\sigma^2$ enclosure, which it does not (the value is 0.150975912759095197001954…). This was a bug in the check, not a disagreement between the two programs. The check was changed to the interval test in the table above.
+Earlier runs, kept in the private research repository, gave the same enclosures. The scripts changed between them only in lines that report provenance and file hashes, with one exception. In the very first run, `compare.py` failed one of its own checks: it required the truncated decimal 0.15097591275909519700 to lie inside the $\sigma^2$ enclosure, which it does not (the value is 0.150975912759095197001954…). This was a bug in the check, not a disagreement between the two programs. The check was changed to the interval test in the table above.
 
 ## Certified constants
 

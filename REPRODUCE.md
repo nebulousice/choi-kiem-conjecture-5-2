@@ -58,8 +58,8 @@ Apart from the date, commit, provenance and timing lines, every output file must
 
 | Run | Primary | Cross-check | Wall time of both programs | Outputs |
 | --- | --- | --- | --- | --- |
-| Run of record: fresh clone of the private pipeline repository (`core.autocrlf=false`) at commit `11937cbfe10d6d518cf8e06699b8c9082f1ce69b`, 2026-11-27 16:21:21–16:21:34 UTC | 1.2 s | 4.9 s | 10 s | [`cert/sigma2/out/run6_clean_11937cb/`](cert/sigma2/out/run6_clean_11937cb/) |
-| Final-gate rerun: fresh clone at commit `e0f9ec4c833f9b65eb205121b1d37a9568766605`, 2026-11-27 17:15:26–17:15:34 UTC | 1.0 s | 4.4 s | 5 s | [`cert/sigma2/out/rerun_e0f9ec4/`](cert/sigma2/out/rerun_e0f9ec4/) (with `diff_vs_run6.log`) |
+| Run of record: fresh clone of the private research repository (`core.autocrlf=false`) at commit `11937cbfe10d6d518cf8e06699b8c9082f1ce69b`, 2026-11-27 16:21:21–16:21:34 UTC | 1.2 s | 4.9 s | 10 s | [`cert/sigma2/out/run6_clean_11937cb/`](cert/sigma2/out/run6_clean_11937cb/) |
+| Final rerun: fresh clone at commit `e0f9ec4c833f9b65eb205121b1d37a9568766605`, 2026-11-27 17:15:26–17:15:34 UTC | 1.0 s | 4.4 s | 5 s | [`cert/sigma2/out/rerun_e0f9ec4/`](cert/sigma2/out/rerun_e0f9ec4/) (with `diff_vs_run6.log`) |
 | Rerun from a fresh copy of this repository's `cert/` and `scripts/` folders, outside any git checkout, 2026-11-27 17:36:29–17:36:38 UTC | 1.1 s | 4.8 s | 7 s (8.7 s for the whole `run.sh`) | [`reproduce-check/`](reproduce-check/) |
 
 In all three runs the exit codes were 0, 0, 0, the three PASS lines appeared, and the enclosures, the $T_n$ hash and the final lines were identical. [`reproduce-check/repro.log`](reproduce-check/repro.log) records the exact commands of the last rerun, the hash comparison and the diff against the run of record.
@@ -108,10 +108,10 @@ python scripts/checks/numerical/check_uniform.py 160
 
 ## 5. The paper
 
-`paper.pdf` was built on 2026-11-27 with Tectonic (XeTeX engine), in this folder:
+`paper.pdf` was built on 2026-11-27 and rebuilt after wording revisions on 2026-11-29, with Tectonic (XeTeX engine), in this folder:
 
 ```
 tectonic -X compile paper.tex
 ```
 
-The build finishes with no errors, no undefined references or citations, and no overfull boxes; the PDF has 21 pages. The paper loads `fontspec` (Latin Modern text without ligatures, so that text extracted from the PDF is searchable), so it needs XeLaTeX or Tectonic; `latexmk -xelatex paper.tex` also works where a TeX distribution with Latin Modern OpenType fonts is installed. Other packages: `amsart`, `geometry`, `amssymb`, `amsthm`, `booktabs`, `xurl`, `hyperref`. The macro `\zenodoDOI` near the top of `paper.tex` is empty; once a Zenodo DOI is assigned, insert it there and the date line will print it.
+The build finishes with no errors, no undefined references or citations, and no overfull boxes; the PDF has 21 pages. The paper loads `fontspec` (Latin Modern text without ligatures, so that text extracted from the PDF is searchable), so it needs XeLaTeX or Tectonic; `latexmk -xelatex paper.tex` also works where a TeX distribution with Latin Modern OpenType fonts is installed. Other packages: `amsart`, `geometry`, `amssymb`, `amsthm`, `booktabs`, `xurl`, `hyperref`. The macro `\zenodoDOI` near the top of `paper.tex` holds the paper's DOI, which the date line prints.

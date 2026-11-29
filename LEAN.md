@@ -3,7 +3,7 @@
 ## Summary
 
 - **Nothing in this result is formalized.** There are no Lean files for it, and no Lean build output.
-- **A formalization of the main theorem is infeasible within this pipeline's budget.** It needs singularity analysis (transfer theorems on $\Delta$-domains), the quasi-powers theorem, Weierstrass preparation with parameters, and Pólya cycle-index and plethysm machinery. To our knowledge Mathlib has none of the first two and only fragments of the others; building them would take months of work. The Choi–Kiem–Lee identities would stay a cited hypothesis in any case.
+- **A formalization of the main theorem is infeasible within this project's budget.** It needs singularity analysis (transfer theorems on $\Delta$-domains), the quasi-powers theorem, Weierstrass preparation with parameters, and Pólya cycle-index and plethysm machinery. To our knowledge Mathlib has none of the first two and only fragments of the others; building them would take months of work. The Choi–Kiem–Lee identities would stay a cited hypothesis in any case.
 - Several small, finite pieces could be formalized cheaply. None has been done.
 
 ## Why a full formalization is infeasible within this budget
