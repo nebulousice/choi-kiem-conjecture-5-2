@@ -56,13 +56,13 @@
 
 % ---------------------------------------------------------------------
 % DOI of this paper. When the macro is empty, nothing is printed.
-\newcommand*{\zenodoDOI}{10.5281/zenodo.24600317}
+\newcommand*{\zenodoDOI}{10.5281/zenodo.24600316}
 % ---------------------------------------------------------------------
 \newcommand*{\doiline}{\ifx\zenodoDOI\empty\else. DOI: \href{https://doi.org/\zenodoDOI}{\nolinkurl{\zenodoDOI}}\fi}
 
 \title[Asymptotic normality of Betti numbers of moduli quotients]{Asymptotic normality of the Betti numbers of \(\Mbar_{0,n}/S_n\), \(\Mbar_{0,n+1}/S_n\) and \(\PP^1[n]/S_n\): a proof of Choi--Kiem Conjecture~5.2}
 \author{Sukhraj Sachdeva}
-\date{2026-11-27; wording revised 2026-11-29\doiline}
+\date{2026-11-27; wording revised 2026-11-29; priority statement and concept DOI added 2026-12-06\doiline}
 
 \begin{document}
 
@@ -202,7 +202,8 @@ Nothing is formalized in Lean (Section~\ref{sec:lean}).
   \item \textbf{Expert verification required.} Verified so far with: four rounds of AI review (Claude Opus checker, Claude Fable adversary, Claude Sonnet arbiter; round~4 at \texttt{fa1b088}: two accepts with zero issues, no major issue); a two-implementation interval-arithmetic certificate for \(\sigma^2>0\) (python-flint/Arb and an independent rational-interval implementation), rerun from a clean clone; no Lean formalization (infeasible, reason given).
   \item A write-up calling the proof ``proposed'' has been public at \url{https://github.com/nebulousice/choi-kiem-conjecture-5-2} since 2026-11-27T15:38:56Z (commit \texttt{5e8d9c3400}).
   \end{itemize}
-\item \emph{Literature search.} A literature and catalog search on 2026-11-27, rerun from 17:17 to 17:28~UTC, found no published proof, disproof or claim of Conjecture~5.2.
+\item \emph{Literature search.} A literature and catalog search on 2026-11-27, rerun from 17:17 to 17:28~UTC, found no published proof, disproof or claim of Conjecture~5.2. A repeat search on 2026-12-06, including code repositories, found none either.
+\item \emph{Priority.} To our knowledge, this paper gives the first proof of Conjecture~5.2 of Choi and Kiem (conditional on the three cited inputs). We claim priority and credit for this proof; the conjecture, the recursion and the methods are credited above.
 \end{itemize}
 Here ``CKL'' abbreviates Choi--Kiem--Lee, and R1--R4 are review rounds 1--4 (Section~\ref{sec:status}); the reason Lean is infeasible is given in Section~\ref{sec:lean}.
 

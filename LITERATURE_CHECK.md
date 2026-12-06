@@ -2,7 +2,7 @@
 
 - **Dates:** first check 2026-11-27 (when the problem was selected); repeated 2026-11-27, 06:14–13:50 UTC, before the proof was claimed (sources that change daily were fetched again after 12:35 UTC); rerun in full before release, 2026-11-27, 17:17:10–17:27:39 UTC.
 - **Question:** has anyone proved or disproved Choi–Kiem Conjecture 5.2, or any case of it, or announced work on it?
-- **Answer:** no proof, disproof or claim was found anywhere, as of the final rerun (2026-11-27, 17:28 UTC). This is a report of what was searched. **It is not a priority claim**, and no novelty is claimed for the proof, which applies standard methods to a known recursion.
+- **Answer:** no proof, disproof or claim was found anywhere, as of the final rerun (2026-11-27, 17:28 UTC). A repeat search on 2026-12-06 also found none. **To our knowledge this is the first proof of Conjecture 5.2** (conditional on the three cited inputs), and we claim priority and credit for it. The proof applies standard methods, credited in the paper, to the known recursion of Choi, Kiem and Lee.
 - **Status of the proof here:** proved (it passed AI review round 4 at commit `fa1b088`), conditional on the Choi–Kiem–Lee identities ([arXiv:2408.10728](https://arxiv.org/abs/2408.10728), a preprint), on identity (5.10) of the source and on the quasi-powers theorem. **Expert verification required** (see [`REVIEWS.md`](REVIEWS.md)).
 
 ## The statement

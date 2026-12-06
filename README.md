@@ -5,7 +5,7 @@
 Disclosure: Human researcher assisted by AI systems during search, proof drafting, and verification. Internally audited and computationally verified, externally unrefereed.
 
 
-> **Paper (Zenodo):** [doi:10.5281/zenodo.24600317](https://doi.org/10.5281/zenodo.24600317), author Sukhraj Sachdeva. The PDF in this repository ([`paper.pdf`](paper.pdf)) is that paper with wording revisions of 2026-11-29 (no change to the mathematics).
+> **Paper (Zenodo):** [doi:10.5281/zenodo.24600316](https://doi.org/10.5281/zenodo.24600316), author Sukhraj Sachdeva. The PDF in this repository ([`paper.pdf`](paper.pdf)) is the latest version of that paper: wording revised 2026-11-29, and on 2026-12-06 a priority statement and the concept DOI were added (no change to the mathematics). The DOI above always resolves to the latest version.
 ## Summary
 
 **Theorem** (proved, conditional on the cited inputs above). Let $`X_n`$ be one of the three families $`\overline{M}_{0,n}/S_n`$, $`\overline{M}_{0,n+1}/S_n`$, $`\mathbb{P}^1[n]/S_n`$. Let $`\xi_n`$ be the random variable that takes the value $k$ with probability proportional to the $2k$-th Betti number of $`X_n`$. Then:
